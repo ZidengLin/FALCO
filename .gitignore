@@ -23,3 +23,14 @@ outputs/
 *.key
 *.zip
 doc/FALCO_CVPR2023.pdf
+
+# Team modules: local environments and downloaded data
+data/
+checkpoints/
+weights/
+venv/
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.ckpt

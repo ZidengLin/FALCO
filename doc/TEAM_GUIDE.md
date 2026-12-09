@@ -7,12 +7,13 @@ Git负责本地版本存档；GitHub负责网上备份、协作和审查。
 ## 当前仓库
 - origin：你自己的GitHub副本 https://github.com/ZidengLin/FALCO
 - upstream：原作者 https://github.com/chi0tzp/FALCO
-- codex/falco-reproduction：本组FALCO复现工作分支。
+- main：全组共享集成分支。
+- codex/falco-reproduction：此前FALCO复现历史分支，不作为新的公共集成目标。
 不要把课程修改推到upstream。原作者分支cvpr23目前保留不动。
 
 ## 推荐协作方式
 1. 在GitHub仓库 Settings → Collaborators 中，由仓库所有者邀请同学的GitHub账号。
-2. 同学克隆仓库并切换到课程工作分支。每人再建立自己的任务分支。
+2. 同学克隆仓库并切换到main共享分支。每人再建立自己的任务分支。
 3. 完成一个明确任务后commit，push自己的分支，在GitHub创建Pull Request。
 4. 另一人检查修改和运行记录，再合并。不要几个人直接覆盖同一分支。
 
@@ -22,7 +23,8 @@ Git负责本地版本存档；GitHub负责网上备份、协作和审查。
 ```powershell
 git clone https://github.com/ZidengLin/FALCO.git
 cd FALCO
-git switch codex/falco-reproduction
+git switch main
+git pull --ff-only origin main
 git switch -c codex/your-name-your-task
 # 修改并检查代码
 git status
@@ -31,7 +33,7 @@ git add scripts/your_file.py
 git commit -m "Describe the completed change"
 git push -u origin codex/your-name-your-task
 ```
-随后用GitHub的Compare & pull request提交合并申请。合并前确认目标分支是本组工作分支，避免默认选择原作者仓库。
+随后用GitHub的Compare & pull request提交合并申请。合并前确认目标分支是main共享分支，避免默认选择原作者仓库。
 
 ## 应当放进Git的内容
 代码、依赖清单、固定实验参数、小型说明和可公开的结果汇总。
