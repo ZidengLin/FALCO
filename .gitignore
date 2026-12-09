@@ -34,3 +34,7 @@ venv/
 *.onnx
 *.safetensors
 *.ckpt
+
+# Track shared experiment configs, not generated experiment artifacts
+!configs/experiments/
+!configs/experiments/**
