@@ -110,6 +110,7 @@ def main():
         print("#. Build StyleGAN2 generator model G and load with pre-trained weights...")
 
     G = load_generator(model_name='stylegan2_ffhq1024', latent_is_w=True, verbose=args.verbose).eval().to(device)
+    G.requires_grad_(False)
 
     ####################################################################################################################
     ##                                                                                                                ##

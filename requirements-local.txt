@@ -1,0 +1,19 @@
+# Python 3.11. Torch CUDA wheels are installed separately from official cu128 index.
+torch==2.7.1
+torchvision==0.22.1
+numpy==1.26.4
+scipy
+scikit-learn
+scikit-image
+Pillow
+matplotlib
+tqdm
+opencv-python-headless
+requests
+ninja
+ftfy
+regex
+packaging
+setuptools
+wheel
+clip @ git+https://github.com/openai/CLIP.git

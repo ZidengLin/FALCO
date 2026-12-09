@@ -10,3 +10,16 @@ models/pretrained/
 datasets/
 experiments/
 visualization/
+
+.venv/
+logs/
+outputs/
+
+# Local credentials and large reference artifacts
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.zip
+doc/FALCO_CVPR2023.pdf

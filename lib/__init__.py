@@ -1,4 +1,4 @@
-from .aux import *
+from .falco_aux import *
 from .config import GENFORCE, GENFORCE_MODELS, STYLEGAN_LAYERS, STYLEGAN2_STYLE_SPACE_LAYERS, \
     STYLEGAN2_STYLE_SPACE_TARGET_LAYERS, E4E, SFD, FARL, FARL_PRETRAIN_MODEL, DATASETS, ARCFACE, CelebA_classes
 from .aligner import FaceAligner

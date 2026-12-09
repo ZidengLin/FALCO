@@ -28,9 +28,17 @@ class AttrLoss(nn.Module):
                                                                                (0.26862954, 0.26130258, 0.27577711))])
 
         elif self.feat_ext == 'farl':
-            self.feat_ext_model, _ = clip.load("ViT-B/16", device='cuda' if self.use_cuda else 'cpu', jit=False)
-            farl_state = torch.load(osp.join('models', 'pretrained', 'farl', FARL_PRETRAIN_MODEL))
-            self.feat_ext_model.load_state_dict(farl_state["state_dict"], strict=False)
+            # FaRL checkpoint already supplies visual weights; avoid downloading redundant CLIP weights.
+            from clip.model import CLIP
+            self.feat_ext_model = CLIP(embed_dim=512, image_resolution=224, vision_layers=12,
+                                      vision_width=768, vision_patch_size=16, context_length=77,
+                                      vocab_size=49408, transformer_width=512,
+                                      transformer_heads=8, transformer_layers=12)
+            farl_state = torch.load(osp.join('models', 'pretrained', 'farl', FARL_PRETRAIN_MODEL), map_location='cpu', weights_only=False)
+            result = self.feat_ext_model.load_state_dict(farl_state["state_dict"], strict=False)
+            missing_visual = [k for k in result.missing_keys if k.startswith('visual.')]
+            if missing_visual:
+                raise RuntimeError('FaRL visual checkpoint incomplete: ' + str(missing_visual))
             self.feat_ext_model.eval()
             self.feat_ext_model.float()
             self.feat_ext_model = self.feat_ext_model.visual
@@ -55,6 +63,7 @@ class AttrLoss(nn.Module):
 
         # REVIEW
         self.feat_ext_model.to('cuda' if self.use_cuda else 'cpu')
+        self.feat_ext_model.requires_grad_(False)
 
         # TODO: add comment
         self.l1_loss = nn.L1Loss()
