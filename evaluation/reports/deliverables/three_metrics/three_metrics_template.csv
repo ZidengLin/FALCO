@@ -1,0 +1,4 @@
+﻿method,config_id,planned_pairs,valid_identity_pairs,original_identity_accuracy,anonymous_identity_accuracy,expression_consistency,expression_pairs,mean_identity_cosine,note
+simswap,<fill>,,,,,,,,filled by `python -m evaluation evaluate` on the method manifest
+falco,<fill>,,,,,,,,filled by `python -m evaluation evaluate` on the method manifest
+nullface,<fill>,,,,,,,,filled by `python -m evaluation evaluate` on the method manifest

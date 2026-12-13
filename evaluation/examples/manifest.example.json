@@ -1,0 +1,26 @@
+[
+  {
+    "sample_id": "pins_000",
+    "method": "falco",
+    "config_id": "m0-pool16-steps50",
+    "status": "ok",
+    "original_path": "datasets/pins_paired30/images/pins_000.jpg",
+    "anonymous_path": "outputs/pins_falco30/0000_pins_000/anonymized.png",
+    "error": null,
+    "dataset": "pins",
+    "split": "test",
+    "label": "Adriana Lima"
+  },
+  {
+    "sample_id": "pins_001",
+    "method": "falco",
+    "config_id": "m0-pool16-steps50",
+    "status": "generation_failed",
+    "original_path": "datasets/pins_paired30/images/pins_001.jpg",
+    "anonymous_path": null,
+    "error": "CUDA out of memory",
+    "dataset": "pins",
+    "split": "test",
+    "label": "Alex Lawther"
+  }
+]

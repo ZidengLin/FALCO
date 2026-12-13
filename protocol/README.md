@@ -9,4 +9,4 @@
 7. 每种方法输出记录至少包含sample_id、method、config_id、status、original_path、anonymous_path、error。
 8. 每次实验提交配置和小型摘要；大型图片和权重另存共享目录，用来源/哈希追溯。
 
-尚未建立强制自动化接口，各模块接入时先用几张共同样本核验。预留目录不代表系统已集成。
+A 已在 `evaluation/` 提供方法无关的统一入口（`python -m evaluation`）：清单字段、指标分母、失败状态和模型指纹见 `evaluation/README.md`。新方法接入时先用几张共同样本核验，预留目录不代表系统已集成。

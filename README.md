@@ -7,7 +7,7 @@
 ## 各同学的入口
 | 成员 | 职责 | 提交位置 |
 |---|---|---|
-| A | 身份/表情评估 | `evaluation/`，公共规则见 `protocol/` |
+| A | 身份/表情评估 | `evaluation/`（用法见 `evaluation/README.md`），公共规则见 `protocol/` |
 | B | SimSwap | `methods/simswap/` |
 | C | FALCO | 现有根目录代码与 `scripts/`；入口见 `methods/falco/` |
 | D | NullFace复现与运行 | `methods/nullface/` |
@@ -30,6 +30,15 @@ methods/                 各匿名化方案的接入说明与独立实现
  scripts/                已有FALCO运行、训练和评价脚本
  lib/, models/           已有FALCO源代码
 ```
+
+## 评估入口（A 已交付）
+
+```powershell
+python -m evaluation verify --datasets-root datasets --out outputs/evaluation/verification
+python -m evaluation evaluate --manifest <方法清单>.json --classifier outputs/evaluation/verification/identity/classifier --out outputs/evaluation/<方法>
+```
+
+权重、预处理、类别顺序、TTA 和失败口径见 `evaluation/README.md` 与 `protocol/README.md`。
 
 为了保留已经验证的运行方式，FALCO旧代码未搬家，也没有改成看似统一但尚未验证的包接口。其他模块分别维护依赖和虚拟环境。
 

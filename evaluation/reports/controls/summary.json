@@ -1,0 +1,935 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-13T08:44:29+00:00",
+  "dataset": "pins",
+  "split": "test",
+  "tta": "none",
+  "preprocessing": "yunet-largest-face-640-crop-224-rgb-bilinear-mean0.5std0.5-v1",
+  "n_records": 90,
+  "input_status_counts": {
+    "ok": 90
+  },
+  "overall": {
+    "planned": 90,
+    "status_counts": {
+      "ok": 90
+    },
+    "decoded_pairs": 90,
+    "expression": {
+      "pairs_with_expressions": 90,
+      "consistency": {
+        "numerator": 66,
+        "denominator": 90,
+        "rate": 0.7333333333333333,
+        "low": 0.6338015621189832,
+        "high": 0.8137618126176642
+      },
+      "consistency_both_faces": {
+        "numerator": 66,
+        "denominator": 90,
+        "rate": 0.7333333333333333,
+        "low": 0.6338015621189832,
+        "high": 0.8137618126176642
+      },
+      "predicted_label_counts": {
+        "angry": 16,
+        "fear": 7,
+        "happy": 61,
+        "neutral": 70,
+        "sad": 26
+      },
+      "transitions": {
+        "angry->angry": 5,
+        "angry->fear": 1,
+        "fear->angry": 1,
+        "fear->fear": 2,
+        "happy->angry": 2,
+        "happy->fear": 1,
+        "happy->happy": 26,
+        "happy->sad": 4,
+        "neutral->angry": 1,
+        "neutral->happy": 2,
+        "neutral->neutral": 28,
+        "neutral->sad": 11,
+        "sad->angry": 1,
+        "sad->sad": 5
+      }
+    },
+    "identity": {
+      "pairs_with_label_and_identity": 89,
+      "original_accuracy": {
+        "numerator": 89,
+        "denominator": 89,
+        "rate": 1.0,
+        "low": 0.9586234547637477,
+        "high": 1.0
+      },
+      "anonymous_accuracy": {
+        "numerator": 80,
+        "denominator": 89,
+        "rate": 0.898876404494382,
+        "low": 0.818863100692257,
+        "high": 0.9458814531080358
+      },
+      "accuracy_drop": 0.10112359550561797,
+      "mcnemar": {
+        "b": 9,
+        "c": 0,
+        "p_value": 0.00390625,
+        "note": "exact two-sided binomial test"
+      },
+      "cosine": {
+        "n": 89,
+        "mean": 0.8148493124267903,
+        "median": 0.9219319833563465,
+        "std": 0.23530277346315895,
+        "min": 0.04940200578902132,
+        "max": 1.0000000000000002
+      }
+    },
+    "identity_denominator_note": "accuracy is computed on pairs that decoded, detected both faces and carry a label; the remaining pairs are reported as unknown, never as successful anonymisation",
+    "anonymous_leakage_bounds_all_planned": {
+      "lower": 0.8888888888888888,
+      "upper": 0.9,
+      "numerator_correct": 80,
+      "unknown_identity_pairs": 1
+    }
+  },
+  "per_method": {
+    "control-blur-heavy": {
+      "planned": 30,
+      "status_counts": {
+        "ok": 30
+      },
+      "decoded_pairs": 30,
+      "expression": {
+        "pairs_with_expressions": 30,
+        "consistency": {
+          "numerator": 12,
+          "denominator": 30,
+          "rate": 0.4,
+          "low": 0.24590628116801852,
+          "high": 0.5767963974667752
+        },
+        "consistency_both_faces": {
+          "numerator": 12,
+          "denominator": 30,
+          "rate": 0.4,
+          "low": 0.24590628116801852,
+          "high": 0.5767963974667752
+        },
+        "predicted_label_counts": {
+          "angry": 6,
+          "fear": 3,
+          "happy": 17,
+          "neutral": 18,
+          "sad": 16
+        },
+        "transitions": {
+          "angry->angry": 1,
+          "angry->fear": 1,
+          "fear->angry": 1,
+          "happy->angry": 1,
+          "happy->fear": 1,
+          "happy->happy": 5,
+          "happy->sad": 4,
+          "neutral->angry": 1,
+          "neutral->happy": 1,
+          "neutral->neutral": 4,
+          "neutral->sad": 8,
+          "sad->sad": 2
+        }
+      },
+      "identity": {
+        "pairs_with_label_and_identity": 29,
+        "original_accuracy": {
+          "numerator": 29,
+          "denominator": 29,
+          "rate": 1.0,
+          "low": 0.8830302015002593,
+          "high": 1.0
+        },
+        "anonymous_accuracy": {
+          "numerator": 20,
+          "denominator": 29,
+          "rate": 0.6896551724137931,
+          "low": 0.5076986576690685,
+          "high": 0.8272438325551679
+        },
+        "accuracy_drop": 0.3103448275862069,
+        "mcnemar": {
+          "b": 9,
+          "c": 0,
+          "p_value": 0.00390625,
+          "note": "exact two-sided binomial test"
+        },
+        "cosine": {
+          "n": 29,
+          "mean": 0.5526556088721943,
+          "median": 0.6145416627952024,
+          "std": 0.23508982041396492,
+          "min": 0.04940200578902132,
+          "max": 0.922814055937989
+        }
+      },
+      "identity_denominator_note": "accuracy is computed on pairs that decoded, detected both faces and carry a label; the remaining pairs are reported as unknown, never as successful anonymisation",
+      "anonymous_leakage_bounds_all_planned": {
+        "lower": 0.6666666666666666,
+        "upper": 0.7,
+        "numerator_correct": 20,
+        "unknown_identity_pairs": 1
+      }
+    },
+    "control-blur-light": {
+      "planned": 30,
+      "status_counts": {
+        "ok": 30
+      },
+      "decoded_pairs": 30,
+      "expression": {
+        "pairs_with_expressions": 30,
+        "consistency": {
+          "numerator": 24,
+          "denominator": 30,
+          "rate": 0.8,
+          "low": 0.6269430358685175,
+          "high": 0.9049489282271013
+        },
+        "consistency_both_faces": {
+          "numerator": 24,
+          "denominator": 30,
+          "rate": 0.8,
+          "low": 0.6269430358685175,
+          "high": 0.9049489282271013
+        },
+        "predicted_label_counts": {
+          "angry": 6,
+          "fear": 2,
+          "happy": 22,
+          "neutral": 24,
+          "sad": 6
+        },
+        "transitions": {
+          "angry->angry": 2,
+          "fear->fear": 1,
+          "happy->angry": 1,
+          "happy->happy": 10,
+          "neutral->happy": 1,
+          "neutral->neutral": 10,
+          "neutral->sad": 3,
+          "sad->angry": 1,
+          "sad->sad": 1
+        }
+      },
+      "identity": {
+        "pairs_with_label_and_identity": 30,
+        "original_accuracy": {
+          "numerator": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "low": 0.8864866068260312,
+          "high": 0.9999999999999999
+        },
+        "anonymous_accuracy": {
+          "numerator": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "low": 0.8864866068260312,
+          "high": 0.9999999999999999
+        },
+        "accuracy_drop": 0.0,
+        "mcnemar": {
+          "b": 0,
+          "c": 0,
+          "p_value": 1.0,
+          "note": "no discordant pairs"
+        },
+        "cosine": {
+          "n": 30,
+          "mean": 0.8831525382896906,
+          "median": 0.9181458413670804,
+          "std": 0.07369867616534301,
+          "min": 0.7215529338388597,
+          "max": 0.9733227505047322
+        }
+      },
+      "identity_denominator_note": "accuracy is computed on pairs that decoded, detected both faces and carry a label; the remaining pairs are reported as unknown, never as successful anonymisation",
+      "anonymous_leakage_bounds_all_planned": {
+        "lower": 1.0,
+        "upper": 1.0,
+        "numerator_correct": 30,
+        "unknown_identity_pairs": 0
+      }
+    },
+    "control-copy": {
+      "planned": 30,
+      "status_counts": {
+        "ok": 30
+      },
+      "decoded_pairs": 30,
+      "expression": {
+        "pairs_with_expressions": 30,
+        "consistency": {
+          "numerator": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "low": 0.8864866068260312,
+          "high": 0.9999999999999999
+        },
+        "consistency_both_faces": {
+          "numerator": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "low": 0.8864866068260312,
+          "high": 0.9999999999999999
+        },
+        "predicted_label_counts": {
+          "angry": 4,
+          "fear": 2,
+          "happy": 22,
+          "neutral": 28,
+          "sad": 4
+        },
+        "transitions": {
+          "angry->angry": 2,
+          "fear->fear": 1,
+          "happy->happy": 11,
+          "neutral->neutral": 14,
+          "sad->sad": 2
+        }
+      },
+      "identity": {
+        "pairs_with_label_and_identity": 30,
+        "original_accuracy": {
+          "numerator": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "low": 0.8864866068260312,
+          "high": 0.9999999999999999
+        },
+        "anonymous_accuracy": {
+          "numerator": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "low": 0.8864866068260312,
+          "high": 0.9999999999999999
+        },
+        "accuracy_drop": 0.0,
+        "mcnemar": {
+          "b": 0,
+          "c": 0,
+          "p_value": 1.0,
+          "note": "no discordant pairs"
+        },
+        "cosine": {
+          "n": 30,
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 9.930136612989092e-17,
+          "min": 1.0,
+          "max": 1.0000000000000002
+        }
+      },
+      "identity_denominator_note": "accuracy is computed on pairs that decoded, detected both faces and carry a label; the remaining pairs are reported as unknown, never as successful anonymisation",
+      "anonymous_leakage_bounds_all_planned": {
+        "lower": 1.0,
+        "upper": 1.0,
+        "numerator_correct": 30,
+        "unknown_identity_pairs": 0
+      }
+    }
+  },
+  "per_config": {
+    "control-blur-heavy::sigma-auto": {
+      "planned": 30,
+      "status_counts": {
+        "ok": 30
+      },
+      "decoded_pairs": 30,
+      "expression": {
+        "pairs_with_expressions": 30,
+        "consistency": {
+          "numerator": 12,
+          "denominator": 30,
+          "rate": 0.4,
+          "low": 0.24590628116801852,
+          "high": 0.5767963974667752
+        },
+        "consistency_both_faces": {
+          "numerator": 12,
+          "denominator": 30,
+          "rate": 0.4,
+          "low": 0.24590628116801852,
+          "high": 0.5767963974667752
+        },
+        "predicted_label_counts": {
+          "angry": 6,
+          "fear": 3,
+          "happy": 17,
+          "neutral": 18,
+          "sad": 16
+        },
+        "transitions": {
+          "angry->angry": 1,
+          "angry->fear": 1,
+          "fear->angry": 1,
+          "happy->angry": 1,
+          "happy->fear": 1,
+          "happy->happy": 5,
+          "happy->sad": 4,
+          "neutral->angry": 1,
+          "neutral->happy": 1,
+          "neutral->neutral": 4,
+          "neutral->sad": 8,
+          "sad->sad": 2
+        }
+      },
+      "identity": {
+        "pairs_with_label_and_identity": 29,
+        "original_accuracy": {
+          "numerator": 29,
+          "denominator": 29,
+          "rate": 1.0,
+          "low": 0.8830302015002593,
+          "high": 1.0
+        },
+        "anonymous_accuracy": {
+          "numerator": 20,
+          "denominator": 29,
+          "rate": 0.6896551724137931,
+          "low": 0.5076986576690685,
+          "high": 0.8272438325551679
+        },
+        "accuracy_drop": 0.3103448275862069,
+        "mcnemar": {
+          "b": 9,
+          "c": 0,
+          "p_value": 0.00390625,
+          "note": "exact two-sided binomial test"
+        },
+        "cosine": {
+          "n": 29,
+          "mean": 0.5526556088721943,
+          "median": 0.6145416627952024,
+          "std": 0.23508982041396492,
+          "min": 0.04940200578902132,
+          "max": 0.922814055937989
+        }
+      },
+      "identity_denominator_note": "accuracy is computed on pairs that decoded, detected both faces and carry a label; the remaining pairs are reported as unknown, never as successful anonymisation",
+      "anonymous_leakage_bounds_all_planned": {
+        "lower": 0.6666666666666666,
+        "upper": 0.7,
+        "numerator_correct": 20,
+        "unknown_identity_pairs": 1
+      }
+    },
+    "control-blur-light::sigma-auto": {
+      "planned": 30,
+      "status_counts": {
+        "ok": 30
+      },
+      "decoded_pairs": 30,
+      "expression": {
+        "pairs_with_expressions": 30,
+        "consistency": {
+          "numerator": 24,
+          "denominator": 30,
+          "rate": 0.8,
+          "low": 0.6269430358685175,
+          "high": 0.9049489282271013
+        },
+        "consistency_both_faces": {
+          "numerator": 24,
+          "denominator": 30,
+          "rate": 0.8,
+          "low": 0.6269430358685175,
+          "high": 0.9049489282271013
+        },
+        "predicted_label_counts": {
+          "angry": 6,
+          "fear": 2,
+          "happy": 22,
+          "neutral": 24,
+          "sad": 6
+        },
+        "transitions": {
+          "angry->angry": 2,
+          "fear->fear": 1,
+          "happy->angry": 1,
+          "happy->happy": 10,
+          "neutral->happy": 1,
+          "neutral->neutral": 10,
+          "neutral->sad": 3,
+          "sad->angry": 1,
+          "sad->sad": 1
+        }
+      },
+      "identity": {
+        "pairs_with_label_and_identity": 30,
+        "original_accuracy": {
+          "numerator": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "low": 0.8864866068260312,
+          "high": 0.9999999999999999
+        },
+        "anonymous_accuracy": {
+          "numerator": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "low": 0.8864866068260312,
+          "high": 0.9999999999999999
+        },
+        "accuracy_drop": 0.0,
+        "mcnemar": {
+          "b": 0,
+          "c": 0,
+          "p_value": 1.0,
+          "note": "no discordant pairs"
+        },
+        "cosine": {
+          "n": 30,
+          "mean": 0.8831525382896906,
+          "median": 0.9181458413670804,
+          "std": 0.07369867616534301,
+          "min": 0.7215529338388597,
+          "max": 0.9733227505047322
+        }
+      },
+      "identity_denominator_note": "accuracy is computed on pairs that decoded, detected both faces and carry a label; the remaining pairs are reported as unknown, never as successful anonymisation",
+      "anonymous_leakage_bounds_all_planned": {
+        "lower": 1.0,
+        "upper": 1.0,
+        "numerator_correct": 30,
+        "unknown_identity_pairs": 0
+      }
+    },
+    "control-copy::identity": {
+      "planned": 30,
+      "status_counts": {
+        "ok": 30
+      },
+      "decoded_pairs": 30,
+      "expression": {
+        "pairs_with_expressions": 30,
+        "consistency": {
+          "numerator": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "low": 0.8864866068260312,
+          "high": 0.9999999999999999
+        },
+        "consistency_both_faces": {
+          "numerator": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "low": 0.8864866068260312,
+          "high": 0.9999999999999999
+        },
+        "predicted_label_counts": {
+          "angry": 4,
+          "fear": 2,
+          "happy": 22,
+          "neutral": 28,
+          "sad": 4
+        },
+        "transitions": {
+          "angry->angry": 2,
+          "fear->fear": 1,
+          "happy->happy": 11,
+          "neutral->neutral": 14,
+          "sad->sad": 2
+        }
+      },
+      "identity": {
+        "pairs_with_label_and_identity": 30,
+        "original_accuracy": {
+          "numerator": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "low": 0.8864866068260312,
+          "high": 0.9999999999999999
+        },
+        "anonymous_accuracy": {
+          "numerator": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "low": 0.8864866068260312,
+          "high": 0.9999999999999999
+        },
+        "accuracy_drop": 0.0,
+        "mcnemar": {
+          "b": 0,
+          "c": 0,
+          "p_value": 1.0,
+          "note": "no discordant pairs"
+        },
+        "cosine": {
+          "n": 30,
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 9.930136612989092e-17,
+          "min": 1.0,
+          "max": 1.0000000000000002
+        }
+      },
+      "identity_denominator_note": "accuracy is computed on pairs that decoded, detected both faces and carry a label; the remaining pairs are reported as unknown, never as successful anonymisation",
+      "anonymous_leakage_bounds_all_planned": {
+        "lower": 1.0,
+        "upper": 1.0,
+        "numerator_correct": 30,
+        "unknown_identity_pairs": 0
+      }
+    }
+  },
+  "models": {
+    "identity": {
+      "name": "opencv_sface_2021dec",
+      "embedding": "L2-normalised 128-d",
+      "input": "112x112 aligned BGR (SFace.alignCrop)",
+      "preprocessing": "yunet-largest-face-640-crop-224-rgb-bilinear-mean0.5std0.5-v1",
+      "weights": {
+        "sface": "models/pretrained/evaluation/sface.onnx",
+        "sface_sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+        "yunet": "models/pretrained/evaluation/yunet.onnx",
+        "yunet_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+      }
+    },
+    "expression": {
+      "name": "vit-face-expression (trpakov/vit-face-expression)",
+      "weights": {
+        "onnx": "models/pretrained/evaluation/emotion.onnx",
+        "sha256": "c7215c0fed307f0bfba8241217ef873e35da1ff255687e817b1fec801aaab445"
+      },
+      "config": {
+        "path": "models/pretrained/evaluation/emotion_config.json",
+        "sha256": "d80a24c10fb9878917064b24b65c59a2abfc8d1c37989e4768354d1180ea35e9"
+      },
+      "class_order": [
+        "angry",
+        "disgust",
+        "fear",
+        "happy",
+        "neutral",
+        "sad",
+        "surprise"
+      ],
+      "input": "224x224 RGB, mean=std=0.5, bilinear",
+      "preprocessing": "yunet-largest-face-640-crop-224-rgb-bilinear-mean0.5std0.5-v1"
+    },
+    "classifier": {
+      "class_order": [
+        "Adriana Lima",
+        "Alex Lawther",
+        "Alexandra Daddario",
+        "Alvaro Morte",
+        "Amanda Crew",
+        "Andy Samberg",
+        "Anne Hathaway",
+        "Anthony Mackie",
+        "Avril Lavigne",
+        "Ben Affleck",
+        "Bill Gates",
+        "Bobby Morley",
+        "Brenton Thwaites",
+        "Brian J. Smith",
+        "Brie Larson",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Chris Pratt",
+        "Christian Bale",
+        "Cristiano Ronaldo",
+        "Danielle Panabaker",
+        "Dominic Purcell",
+        "Dwayne Johnson",
+        "Eliza Taylor",
+        "Elizabeth Lail",
+        "Emilia Clarke",
+        "Emma Stone",
+        "Emma Watson",
+        "Gwyneth Paltrow",
+        "Henry Cavil",
+        "Hugh Jackman",
+        "Inbar Lavi",
+        "Irina Shayk",
+        "Jake Mcdorman",
+        "Jason Momoa",
+        "Jennifer Lawrence",
+        "Jeremy Renner",
+        "Jessica Barden",
+        "Jimmy Fallon",
+        "Johnny Depp",
+        "Josh Radnor",
+        "Katharine Mcphee",
+        "Katherine Langford",
+        "Keanu Reeves",
+        "Krysten Ritter",
+        "Leonardo DiCaprio",
+        "Lili Reinhart",
+        "Lindsey Morgan",
+        "Lionel Messi",
+        "Logan Lerman",
+        "Madelaine Petsch",
+        "Maisie Williams",
+        "Maria Pedraza",
+        "Marie Avgeropoulos",
+        "Mark Ruffalo",
+        "Mark Zuckerberg",
+        "Megan Fox",
+        "Miley Cyrus",
+        "Millie Bobby Brown",
+        "Morena Baccarin",
+        "Morgan Freeman",
+        "Nadia Hilker",
+        "Natalie Dormer",
+        "Natalie Portman",
+        "Neil Patrick Harris",
+        "Pedro Alonso",
+        "Penn Badgley",
+        "Rami Malek",
+        "Rebecca Ferguson",
+        "Richard Harmon",
+        "Rihanna",
+        "Robert De Niro",
+        "Robert Downey Jr",
+        "Sarah Wayne Callies",
+        "Selena Gomez",
+        "Shakira Isabel Mebarak",
+        "Sophie Turner",
+        "Stephen Amell",
+        "Taylor Swift",
+        "Tom Cruise",
+        "Tom Hardy",
+        "Tom Hiddleston",
+        "Tom Holland",
+        "Tuppence Middleton",
+        "Ursula Corbero",
+        "Wentworth Miller",
+        "Zac Efron",
+        "Zendaya",
+        "Zoe Saldana",
+        "alycia dabnem carey",
+        "amber heard",
+        "barack obama",
+        "barbara palvin",
+        "camila mendes",
+        "elizabeth olsen",
+        "ellen page",
+        "elon musk",
+        "gal gadot",
+        "grant gustin",
+        "jeff bezos",
+        "kiernen shipka",
+        "margot robbie",
+        "melissa fumero",
+        "scarlett johansson",
+        "tom ellis"
+      ],
+      "label_to_index": {
+        "Adriana Lima": 0,
+        "Alex Lawther": 1,
+        "Alexandra Daddario": 2,
+        "Alvaro Morte": 3,
+        "Amanda Crew": 4,
+        "Andy Samberg": 5,
+        "Anne Hathaway": 6,
+        "Anthony Mackie": 7,
+        "Avril Lavigne": 8,
+        "Ben Affleck": 9,
+        "Bill Gates": 10,
+        "Bobby Morley": 11,
+        "Brenton Thwaites": 12,
+        "Brian J. Smith": 13,
+        "Brie Larson": 14,
+        "Chris Evans": 15,
+        "Chris Hemsworth": 16,
+        "Chris Pratt": 17,
+        "Christian Bale": 18,
+        "Cristiano Ronaldo": 19,
+        "Danielle Panabaker": 20,
+        "Dominic Purcell": 21,
+        "Dwayne Johnson": 22,
+        "Eliza Taylor": 23,
+        "Elizabeth Lail": 24,
+        "Emilia Clarke": 25,
+        "Emma Stone": 26,
+        "Emma Watson": 27,
+        "Gwyneth Paltrow": 28,
+        "Henry Cavil": 29,
+        "Hugh Jackman": 30,
+        "Inbar Lavi": 31,
+        "Irina Shayk": 32,
+        "Jake Mcdorman": 33,
+        "Jason Momoa": 34,
+        "Jennifer Lawrence": 35,
+        "Jeremy Renner": 36,
+        "Jessica Barden": 37,
+        "Jimmy Fallon": 38,
+        "Johnny Depp": 39,
+        "Josh Radnor": 40,
+        "Katharine Mcphee": 41,
+        "Katherine Langford": 42,
+        "Keanu Reeves": 43,
+        "Krysten Ritter": 44,
+        "Leonardo DiCaprio": 45,
+        "Lili Reinhart": 46,
+        "Lindsey Morgan": 47,
+        "Lionel Messi": 48,
+        "Logan Lerman": 49,
+        "Madelaine Petsch": 50,
+        "Maisie Williams": 51,
+        "Maria Pedraza": 52,
+        "Marie Avgeropoulos": 53,
+        "Mark Ruffalo": 54,
+        "Mark Zuckerberg": 55,
+        "Megan Fox": 56,
+        "Miley Cyrus": 57,
+        "Millie Bobby Brown": 58,
+        "Morena Baccarin": 59,
+        "Morgan Freeman": 60,
+        "Nadia Hilker": 61,
+        "Natalie Dormer": 62,
+        "Natalie Portman": 63,
+        "Neil Patrick Harris": 64,
+        "Pedro Alonso": 65,
+        "Penn Badgley": 66,
+        "Rami Malek": 67,
+        "Rebecca Ferguson": 68,
+        "Richard Harmon": 69,
+        "Rihanna": 70,
+        "Robert De Niro": 71,
+        "Robert Downey Jr": 72,
+        "Sarah Wayne Callies": 73,
+        "Selena Gomez": 74,
+        "Shakira Isabel Mebarak": 75,
+        "Sophie Turner": 76,
+        "Stephen Amell": 77,
+        "Taylor Swift": 78,
+        "Tom Cruise": 79,
+        "Tom Hardy": 80,
+        "Tom Hiddleston": 81,
+        "Tom Holland": 82,
+        "Tuppence Middleton": 83,
+        "Ursula Corbero": 84,
+        "Wentworth Miller": 85,
+        "Zac Efron": 86,
+        "Zendaya": 87,
+        "Zoe Saldana": 88,
+        "alycia dabnem carey": 89,
+        "amber heard": 90,
+        "barack obama": 91,
+        "barbara palvin": 92,
+        "camila mendes": 93,
+        "elizabeth olsen": 94,
+        "ellen page": 95,
+        "elon musk": 96,
+        "gal gadot": 97,
+        "grant gustin": 98,
+        "jeff bezos": 99,
+        "kiernen shipka": 100,
+        "margot robbie": 101,
+        "melissa fumero": 102,
+        "scarlett johansson": 103,
+        "tom ellis": 104
+      },
+      "n_classes": 105,
+      "n_features": 128,
+      "head": {
+        "type": "LinearSVC",
+        "C": 1.0,
+        "random_state": 2026
+      },
+      "training": {
+        "train_manifest_size": 1575,
+        "train_embedded": 1574,
+        "test_manifest_size": 525,
+        "test_embedded": 525,
+        "seed": 2026,
+        "class_order_source": "estimator.classes_ (sorted labels)",
+        "head": {
+          "type": "LinearSVC",
+          "C": 1.0,
+          "random_state": 2026
+        }
+      },
+      "feature": {
+        "name": "opencv_sface_2021dec",
+        "embedding": "L2-normalised 128-d",
+        "input": "112x112 aligned BGR (SFace.alignCrop)",
+        "preprocessing": "yunet-largest-face-640-crop-224-rgb-bilinear-mean0.5std0.5-v1",
+        "weights": {
+          "sface": "models/pretrained/evaluation/sface.onnx",
+          "sface_sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+          "yunet": "models/pretrained/evaluation/yunet.onnx",
+          "yunet_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+        }
+      },
+      "preprocessing": "yunet-largest-face-640-crop-224-rgb-bilinear-mean0.5std0.5-v1",
+      "hypothesis": "closed-set classification over the trained identities"
+    }
+  },
+  "assets": {
+    "yunet": {
+      "role": "yunet",
+      "path": "models\\pretrained\\evaluation\\yunet.onnx",
+      "filename": "yunet.onnx",
+      "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+      "bytes": 232589,
+      "source": "https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet",
+      "note": "YuNet 2023mar, OpenCV Zoo, MIT"
+    },
+    "sface": {
+      "role": "sface",
+      "path": "models\\pretrained\\evaluation\\sface.onnx",
+      "filename": "sface.onnx",
+      "sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+      "bytes": 38696353,
+      "source": "https://github.com/opencv/opencv_zoo/tree/main/models/face_recognition_sface",
+      "note": "SFace 2021dec, 128-d embedding, Apache-2.0"
+    },
+    "emotion": {
+      "role": "emotion",
+      "path": "models\\pretrained\\evaluation\\emotion.onnx",
+      "filename": "emotion.onnx",
+      "sha256": "c7215c0fed307f0bfba8241217ef873e35da1ff255687e817b1fec801aaab445",
+      "bytes": 87337514,
+      "source": "https://huggingface.co/onnx-community/vit-face-expression-ONNX",
+      "note": "ViT-B/16 FER-2013, INT8 quantised"
+    },
+    "emotion_config": {
+      "role": "emotion_config",
+      "path": "models\\pretrained\\evaluation\\emotion_config.json",
+      "filename": "emotion_config.json",
+      "sha256": "d80a24c10fb9878917064b24b65c59a2abfc8d1c37989e4768354d1180ea35e9",
+      "bytes": 949,
+      "source": "https://huggingface.co/onnx-community/vit-face-expression-ONNX",
+      "note": "defines id2label order"
+    },
+    "emotion_preprocessor": {
+      "role": "emotion_preprocessor",
+      "path": "models\\pretrained\\evaluation\\emotion_preprocessor.json",
+      "filename": "emotion_preprocessor.json",
+      "sha256": "ae9bb157b9629887cc74913a4e7c12c9308f374f0930e8072320e8f2e1583c5e",
+      "bytes": 353,
+      "source": "https://huggingface.co/onnx-community/vit-face-expression-ONNX",
+      "note": "224x224, mean/std 0.5"
+    }
+  },
+  "environment": {
+    "python": "3.13.2",
+    "executable": "python",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.2.4",
+    "opencv": "5.1.0",
+    "onnxruntime": "1.32.0",
+    "pillow": "13.0.0"
+  },
+  "boundaries": [
+    "Identity accuracy is closed-set over the trained identity list; it is not an open-set identification claim.",
+    "Cosine similarity is a feature similarity, not a probability or an accuracy.",
+    "Expression consistency only says two predictions agree; both can be wrong.",
+    "Pairs without both faces or without a label are excluded from the paired metric and reported as unknown.",
+    "Datasets and models are fixed per report; scores from different splits or heads are not directly rankable."
+  ]
+}

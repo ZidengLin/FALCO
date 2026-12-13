@@ -1,0 +1,91 @@
+﻿sample_id,method,config_id,dataset,split,identity_label,input_status,status,original_face_detected,anonymous_face_detected,original_expression,anonymous_expression,expression_consistent,expression_consistent_both_faces,original_identity,anonymous_identity,identity_correct_original,identity_correct_anonymous,identity_cosine,error,seconds
+pins_Emma_Watson_15,control-copy,identity,pins,test,Emma Watson,ok,ok,True,True,neutral,neutral,True,True,Emma Watson,Emma Watson,True,True,1.0,,0.8078
+pins_Emma_Watson_15,control-blur-light,sigma-auto,pins,test,Emma Watson,ok,ok,True,True,neutral,neutral,True,True,Emma Watson,Emma Watson,True,True,0.9181711897216459,,0.7322
+pins_Emma_Watson_15,control-blur-heavy,sigma-auto,pins,test,Emma Watson,ok,ok,True,True,neutral,neutral,True,True,Emma Watson,Emma Watson,True,True,0.8426417695806321,,0.7327
+pins_margot_robbie_15,control-copy,identity,pins,test,margot robbie,ok,ok,True,True,happy,happy,True,True,margot robbie,margot robbie,True,True,1.0,,0.8215
+pins_margot_robbie_15,control-blur-light,sigma-auto,pins,test,margot robbie,ok,ok,True,True,happy,happy,True,True,margot robbie,margot robbie,True,True,0.9733227505047322,,0.8198
+pins_margot_robbie_15,control-blur-heavy,sigma-auto,pins,test,margot robbie,ok,ok,True,True,happy,happy,True,True,margot robbie,margot robbie,True,True,0.922814055937989,,0.8152
+pins_Brenton_Thwaites_15,control-copy,identity,pins,test,Brenton Thwaites,ok,ok,True,True,happy,happy,True,True,Brenton Thwaites,Brenton Thwaites,True,True,1.0000000000000002,,0.708
+pins_Brenton_Thwaites_15,control-blur-light,sigma-auto,pins,test,Brenton Thwaites,ok,ok,True,True,happy,happy,True,True,Brenton Thwaites,Brenton Thwaites,True,True,0.82874323046083,,0.7061
+pins_Brenton_Thwaites_15,control-blur-heavy,sigma-auto,pins,test,Brenton Thwaites,ok,ok,True,True,happy,happy,True,True,Brenton Thwaites,Brenton Thwaites,True,True,0.6280119140169012,,0.7072
+pins_Natalie_Dormer_15,control-copy,identity,pins,test,Natalie Dormer,ok,ok,True,True,happy,happy,True,True,Natalie Dormer,Natalie Dormer,True,True,1.0,,0.7199
+pins_Natalie_Dormer_15,control-blur-light,sigma-auto,pins,test,Natalie Dormer,ok,ok,True,True,happy,happy,True,True,Natalie Dormer,Natalie Dormer,True,True,0.9241958050882518,,0.719
+pins_Natalie_Dormer_15,control-blur-heavy,sigma-auto,pins,test,Natalie Dormer,ok,ok,True,True,happy,happy,True,True,Natalie Dormer,Natalie Dormer,True,True,0.7479036360293334,,0.7163
+pins_Zac_Efron_15,control-copy,identity,pins,test,Zac Efron,ok,ok,True,True,sad,sad,True,True,Zac Efron,Zac Efron,True,True,1.0000000000000002,,0.7057
+pins_Zac_Efron_15,control-blur-light,sigma-auto,pins,test,Zac Efron,ok,ok,True,True,sad,angry,False,False,Zac Efron,Zac Efron,True,True,0.732320419205726,,0.6962
+pins_Zac_Efron_15,control-blur-heavy,sigma-auto,pins,test,Zac Efron,ok,ok,True,True,sad,sad,True,True,Zac Efron,Zac Efron,True,True,0.3393393145483331,,0.6955
+pins_Tom_Holland_15,control-copy,identity,pins,test,Tom Holland,ok,ok,True,True,happy,happy,True,True,Tom Holland,Tom Holland,True,True,1.0,,0.6971
+pins_Tom_Holland_15,control-blur-light,sigma-auto,pins,test,Tom Holland,ok,ok,True,True,happy,happy,True,True,Tom Holland,Tom Holland,True,True,0.8587479120013608,,0.6936
+pins_Tom_Holland_15,control-blur-heavy,sigma-auto,pins,test,Tom Holland,ok,ok,True,True,happy,sad,False,False,Tom Holland,Tom Cruise,True,False,0.20066397001439878,,0.6969
+pins_Katherine_Langford_15,control-copy,identity,pins,test,Katherine Langford,ok,ok,True,True,neutral,neutral,True,True,Katherine Langford,Katherine Langford,True,True,1.0,,0.7567
+pins_Katherine_Langford_15,control-blur-light,sigma-auto,pins,test,Katherine Langford,ok,ok,True,True,neutral,neutral,True,True,Katherine Langford,Katherine Langford,True,True,0.9471895220541388,,0.7541
+pins_Katherine_Langford_15,control-blur-heavy,sigma-auto,pins,test,Katherine Langford,ok,ok,True,True,neutral,sad,False,False,Katherine Langford,Katherine Langford,True,True,0.8374935593617242,,0.7534
+pins_barack_obama_15,control-copy,identity,pins,test,barack obama,ok,ok,True,True,neutral,neutral,True,True,barack obama,barack obama,True,True,1.0,,0.7164
+pins_barack_obama_15,control-blur-light,sigma-auto,pins,test,barack obama,ok,ok,True,True,neutral,neutral,True,True,barack obama,barack obama,True,True,0.9341890971537081,,0.71
+pins_barack_obama_15,control-blur-heavy,sigma-auto,pins,test,barack obama,ok,ok,True,True,neutral,sad,False,False,barack obama,barack obama,True,True,0.6789717388555891,,0.7189
+pins_Wentworth_Miller_15,control-copy,identity,pins,test,Wentworth Miller,ok,ok,True,True,neutral,neutral,True,True,Wentworth Miller,Wentworth Miller,True,True,1.0000000000000002,,0.7328
+pins_Wentworth_Miller_15,control-blur-light,sigma-auto,pins,test,Wentworth Miller,ok,ok,True,True,neutral,neutral,True,True,Wentworth Miller,Wentworth Miller,True,True,0.9219319833563465,,0.7321
+pins_Wentworth_Miller_15,control-blur-heavy,sigma-auto,pins,test,Wentworth Miller,ok,ok,True,True,neutral,neutral,True,True,Wentworth Miller,Wentworth Miller,True,True,0.6932380669999779,,0.7335
+pins_Penn_Badgley_15,control-copy,identity,pins,test,Penn Badgley,ok,ok,True,True,neutral,neutral,True,True,Penn Badgley,Penn Badgley,True,True,1.0,,0.7164
+pins_Penn_Badgley_15,control-blur-light,sigma-auto,pins,test,Penn Badgley,ok,ok,True,True,neutral,neutral,True,True,Penn Badgley,Penn Badgley,True,True,0.9554600811496771,,0.7157
+pins_Penn_Badgley_15,control-blur-heavy,sigma-auto,pins,test,Penn Badgley,ok,ok,True,True,neutral,neutral,True,True,Penn Badgley,Penn Badgley,True,True,0.7258278356691032,,0.7167
+pins_Selena_Gomez_15,control-copy,identity,pins,test,Selena Gomez,ok,ok,True,True,neutral,neutral,True,True,Selena Gomez,Selena Gomez,True,True,1.0,,0.6938
+pins_Selena_Gomez_15,control-blur-light,sigma-auto,pins,test,Selena Gomez,ok,ok,True,True,neutral,sad,False,False,Selena Gomez,Selena Gomez,True,True,0.7215529338388597,,0.6902
+pins_Selena_Gomez_15,control-blur-heavy,sigma-auto,pins,test,Selena Gomez,ok,ok,True,True,neutral,angry,False,False,Selena Gomez,Rihanna,True,False,0.2143310736763311,,0.6928
+pins_Robert_Downey_Jr_15,control-copy,identity,pins,test,Robert Downey Jr,ok,ok,True,True,neutral,neutral,True,True,Robert Downey Jr,Robert Downey Jr,True,True,1.0,,0.6955
+pins_Robert_Downey_Jr_15,control-blur-light,sigma-auto,pins,test,Robert Downey Jr,ok,ok,True,True,neutral,neutral,True,True,Robert Downey Jr,Robert Downey Jr,True,True,0.9064157752395012,,0.6972
+pins_Robert_Downey_Jr_15,control-blur-heavy,sigma-auto,pins,test,Robert Downey Jr,ok,ok,True,True,neutral,sad,False,False,Robert Downey Jr,Robert Downey Jr,True,True,0.4598393921030549,,0.6947
+pins_Jason_Momoa_15,control-copy,identity,pins,test,Jason Momoa,ok,ok,True,True,neutral,neutral,True,True,Jason Momoa,Jason Momoa,True,True,1.0000000000000002,,0.7139
+pins_Jason_Momoa_15,control-blur-light,sigma-auto,pins,test,Jason Momoa,ok,ok,True,True,neutral,happy,False,False,Jason Momoa,Jason Momoa,True,True,0.953145260703597,,0.7153
+pins_Jason_Momoa_15,control-blur-heavy,sigma-auto,pins,test,Jason Momoa,ok,ok,True,True,neutral,happy,False,False,Jason Momoa,Jason Momoa,True,True,0.7670376367554199,,0.7168
+pins_Stephen_Amell_15,control-copy,identity,pins,test,Stephen Amell,ok,ok,True,True,neutral,neutral,True,True,Stephen Amell,Stephen Amell,True,True,1.0,,0.7189
+pins_Stephen_Amell_15,control-blur-light,sigma-auto,pins,test,Stephen Amell,ok,ok,True,True,neutral,neutral,True,True,Stephen Amell,Stephen Amell,True,True,0.9275198598219943,,0.7179
+pins_Stephen_Amell_15,control-blur-heavy,sigma-auto,pins,test,Stephen Amell,ok,ok,True,True,neutral,sad,False,False,Stephen Amell,Stephen Amell,True,True,0.6915918222293186,,0.7165
+pins_Emilia_Clarke_15,control-copy,identity,pins,test,Emilia Clarke,ok,ok,True,True,happy,happy,True,True,Emilia Clarke,Emilia Clarke,True,True,1.0,,0.7039
+pins_Emilia_Clarke_15,control-blur-light,sigma-auto,pins,test,Emilia Clarke,ok,ok,True,True,happy,happy,True,True,Emilia Clarke,Emilia Clarke,True,True,0.8555538264664219,,0.7031
+pins_Emilia_Clarke_15,control-blur-heavy,sigma-auto,pins,test,Emilia Clarke,ok,ok,True,True,happy,happy,True,True,Emilia Clarke,Lili Reinhart,True,False,0.5164004626362134,,0.7029
+pins_elizabeth_olsen_15,control-copy,identity,pins,test,elizabeth olsen,ok,ok,True,True,neutral,neutral,True,True,elizabeth olsen,elizabeth olsen,True,True,1.0,,0.756
+pins_elizabeth_olsen_15,control-blur-light,sigma-auto,pins,test,elizabeth olsen,ok,ok,True,True,neutral,neutral,True,True,elizabeth olsen,elizabeth olsen,True,True,0.9517935568637199,,0.756
+pins_elizabeth_olsen_15,control-blur-heavy,sigma-auto,pins,test,elizabeth olsen,ok,ok,True,True,neutral,sad,False,False,elizabeth olsen,elizabeth olsen,True,True,0.8017599949999422,,0.7554
+pins_Pedro_Alonso_15,control-copy,identity,pins,test,Pedro Alonso,ok,ok,True,True,angry,angry,True,True,Pedro Alonso,Pedro Alonso,True,True,1.0000000000000002,,0.6925
+pins_Pedro_Alonso_15,control-blur-light,sigma-auto,pins,test,Pedro Alonso,ok,ok,True,True,angry,angry,True,True,Pedro Alonso,Pedro Alonso,True,True,0.8593317209001259,,0.6926
+pins_Pedro_Alonso_15,control-blur-heavy,sigma-auto,pins,test,Pedro Alonso,ok,ok,True,True,angry,angry,True,True,Pedro Alonso,Pedro Alonso,True,True,0.4101415075551683,,0.6949
+pins_melissa_fumero_15,control-copy,identity,pins,test,melissa fumero,ok,ok,True,True,happy,happy,True,True,melissa fumero,melissa fumero,True,True,1.0,,0.6935
+pins_melissa_fumero_15,control-blur-light,sigma-auto,pins,test,melissa fumero,ok,ok,True,True,happy,happy,True,True,melissa fumero,melissa fumero,True,True,0.8846857697815407,,0.6949
+pins_melissa_fumero_15,control-blur-heavy,sigma-auto,pins,test,melissa fumero,ok,ok,True,True,happy,sad,False,False,melissa fumero,Elizabeth Lail,True,False,0.344787849754918,,0.6932
+pins_Leonardo_DiCaprio_15,control-copy,identity,pins,test,Leonardo DiCaprio,ok,ok,True,True,neutral,neutral,True,True,Leonardo DiCaprio,Leonardo DiCaprio,True,True,1.0,,0.7056
+pins_Leonardo_DiCaprio_15,control-blur-light,sigma-auto,pins,test,Leonardo DiCaprio,ok,ok,True,True,neutral,neutral,True,True,Leonardo DiCaprio,Leonardo DiCaprio,True,True,0.9385877408816551,,0.7069
+pins_Leonardo_DiCaprio_15,control-blur-heavy,sigma-auto,pins,test,Leonardo DiCaprio,ok,ok,True,True,neutral,neutral,True,True,Leonardo DiCaprio,Leonardo DiCaprio,True,True,0.5967023669544502,,0.7078
+pins_Robert_De_Niro_15,control-copy,identity,pins,test,Robert De Niro,ok,ok,True,True,happy,happy,True,True,Robert De Niro,Robert De Niro,True,True,1.0000000000000002,,0.6907
+pins_Robert_De_Niro_15,control-blur-light,sigma-auto,pins,test,Robert De Niro,ok,ok,True,True,happy,happy,True,True,Robert De Niro,Robert De Niro,True,True,0.7367951228592727,,0.6936
+pins_Robert_De_Niro_15,control-blur-heavy,sigma-auto,pins,test,Robert De Niro,ok,ok,True,True,happy,sad,False,False,Robert De Niro,Jeremy Renner,True,False,0.04940200578902132,,0.6962
+pins_Morgan_Freeman_15,control-copy,identity,pins,test,Morgan Freeman,ok,ok,True,True,sad,sad,True,True,Morgan Freeman,Morgan Freeman,True,True,1.0,,0.7141
+pins_Morgan_Freeman_15,control-blur-light,sigma-auto,pins,test,Morgan Freeman,ok,ok,True,True,sad,sad,True,True,Morgan Freeman,Morgan Freeman,True,True,0.9276028769548528,,0.7127
+pins_Morgan_Freeman_15,control-blur-heavy,sigma-auto,pins,test,Morgan Freeman,ok,ok,True,True,sad,sad,True,False,,,,,,,0.6431
+pins_barbara_palvin_15,control-copy,identity,pins,test,barbara palvin,ok,ok,True,True,neutral,neutral,True,True,barbara palvin,barbara palvin,True,True,1.0,,0.8587
+pins_barbara_palvin_15,control-blur-light,sigma-auto,pins,test,barbara palvin,ok,ok,True,True,neutral,neutral,True,True,barbara palvin,barbara palvin,True,True,0.9512137104690296,,0.8531
+pins_barbara_palvin_15,control-blur-heavy,sigma-auto,pins,test,barbara palvin,ok,ok,True,True,neutral,sad,False,False,barbara palvin,barbara palvin,True,True,0.8914609397957654,,0.8488
+pins_Rihanna_15,control-copy,identity,pins,test,Rihanna,ok,ok,True,True,neutral,neutral,True,True,Rihanna,Rihanna,True,True,1.0,,0.6958
+pins_Rihanna_15,control-blur-light,sigma-auto,pins,test,Rihanna,ok,ok,True,True,neutral,sad,False,False,Rihanna,Rihanna,True,True,0.9322183419030174,,0.7001
+pins_Rihanna_15,control-blur-heavy,sigma-auto,pins,test,Rihanna,ok,ok,True,True,neutral,sad,False,False,Rihanna,Rihanna,True,True,0.4866604643366953,,0.6991
+pins_Adriana_Lima_15,control-copy,identity,pins,test,Adriana Lima,ok,ok,True,True,neutral,neutral,True,True,Adriana Lima,Adriana Lima,True,True,1.0,,0.6907
+pins_Adriana_Lima_15,control-blur-light,sigma-auto,pins,test,Adriana Lima,ok,ok,True,True,neutral,sad,False,False,Adriana Lima,Adriana Lima,True,True,0.7376888373742073,,0.69
+pins_Adriana_Lima_15,control-blur-heavy,sigma-auto,pins,test,Adriana Lima,ok,ok,True,True,neutral,sad,False,False,Adriana Lima,tom ellis,True,False,0.23994160923290964,,0.6909
+pins_Lili_Reinhart_15,control-copy,identity,pins,test,Lili Reinhart,ok,ok,True,True,happy,happy,True,True,Lili Reinhart,Lili Reinhart,True,True,1.0,,0.717
+pins_Lili_Reinhart_15,control-blur-light,sigma-auto,pins,test,Lili Reinhart,ok,ok,True,True,happy,happy,True,True,Lili Reinhart,Lili Reinhart,True,True,0.9293818865032748,,0.7161
+pins_Lili_Reinhart_15,control-blur-heavy,sigma-auto,pins,test,Lili Reinhart,ok,ok,True,True,happy,happy,True,True,Lili Reinhart,Lili Reinhart,True,True,0.6594459005289559,,0.7159
+pins_Megan_Fox_15,control-copy,identity,pins,test,Megan Fox,ok,ok,True,True,happy,happy,True,True,Megan Fox,Megan Fox,True,True,1.0,,0.6973
+pins_Megan_Fox_15,control-blur-light,sigma-auto,pins,test,Megan Fox,ok,ok,True,True,happy,happy,True,True,Megan Fox,Megan Fox,True,True,0.8370597790611449,,0.6932
+pins_Megan_Fox_15,control-blur-heavy,sigma-auto,pins,test,Megan Fox,ok,ok,True,True,happy,sad,False,False,Megan Fox,ellen page,True,False,0.3490896383394144,,0.6941
+pins_Dominic_Purcell_15,control-copy,identity,pins,test,Dominic Purcell,ok,ok,True,True,happy,happy,True,True,Dominic Purcell,Dominic Purcell,True,True,1.0,,0.6935
+pins_Dominic_Purcell_15,control-blur-light,sigma-auto,pins,test,Dominic Purcell,ok,ok,True,True,happy,angry,False,False,Dominic Purcell,Dominic Purcell,True,True,0.813229253309832,,0.6909
+pins_Dominic_Purcell_15,control-blur-heavy,sigma-auto,pins,test,Dominic Purcell,ok,ok,True,True,happy,angry,False,False,Dominic Purcell,Taylor Swift,True,False,0.24194130188933707,,0.6936
+pins_Miley_Cyrus_15,control-copy,identity,pins,test,Miley Cyrus,ok,ok,True,True,fear,fear,True,True,Miley Cyrus,Miley Cyrus,True,True,1.0,,0.7196
+pins_Miley_Cyrus_15,control-blur-light,sigma-auto,pins,test,Miley Cyrus,ok,ok,True,True,fear,fear,True,True,Miley Cyrus,Miley Cyrus,True,True,0.9181204930125151,,0.7196
+pins_Miley_Cyrus_15,control-blur-heavy,sigma-auto,pins,test,Miley Cyrus,ok,ok,True,True,fear,angry,False,False,Miley Cyrus,Miley Cyrus,True,True,0.6145416627952024,,0.7163
+pins_ellen_page_15,control-copy,identity,pins,test,ellen page,ok,ok,True,True,happy,happy,True,True,ellen page,ellen page,True,True,1.0,,0.6948
+pins_ellen_page_15,control-blur-light,sigma-auto,pins,test,ellen page,ok,ok,True,True,happy,happy,True,True,ellen page,ellen page,True,True,0.8026193894275758,,0.6936
+pins_ellen_page_15,control-blur-heavy,sigma-auto,pins,test,ellen page,ok,ok,True,True,happy,fear,False,False,ellen page,Maria Pedraza,True,False,0.3368221154871758,,0.6953
+pins_Rami_Malek_15,control-copy,identity,pins,test,Rami Malek,ok,ok,True,True,angry,angry,True,True,Rami Malek,Rami Malek,True,True,1.0,,0.7111
+pins_Rami_Malek_15,control-blur-light,sigma-auto,pins,test,Rami Malek,ok,ok,True,True,angry,angry,True,True,Rami Malek,Rami Malek,True,True,0.9157880226221583,,0.7093
+pins_Rami_Malek_15,control-blur-heavy,sigma-auto,pins,test,Rami Malek,ok,ok,True,True,angry,fear,False,False,Rami Malek,Rami Malek,True,True,0.7382090514203579,,0.7029
