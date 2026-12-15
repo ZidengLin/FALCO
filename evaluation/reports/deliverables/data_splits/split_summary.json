@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-12-13T08:44:37+00:00",
+  "fer2013": {
+    "split": "PrivateTest (official FER-2013 test split)",
+    "n": 3589,
+    "class_order_in_csv": [
+      "angry",
+      "disgust",
+      "fear",
+      "happy",
+      "sad",
+      "surprise",
+      "neutral"
+    ],
+    "class_counts": {
+      "angry": 491,
+      "disgust": 55,
+      "fear": 528,
+      "happy": 879,
+      "neutral": 626,
+      "sad": 594,
+      "surprise": 416
+    },
+    "note": "FER-2013 CSV integers do NOT match the expression model's id2label order; label_name is the authoritative field for scoring."
+  },
+  "pins_subset": {
+    "source": "https://huggingface.co/datasets/AI-Solutions-KK/face_recognition_dataset",
+    "sampling": "20 per identity, seed 2026, 15 train + 5 test per identity, 105 identities",
+    "n_total": 2100,
+    "n_train": 1575,
+    "n_test": 525,
+    "n_classes": 105,
+    "split_rule": "per-identity shuffled, first 15 -> train, last 5 -> test",
+    "note": "public Pins-format mirror subset, not the complete Pins benchmark"
+  }
+}

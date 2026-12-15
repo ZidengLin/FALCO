@@ -1,0 +1,135 @@
+{
+  "root": "<local CelebA root>",
+  "created_utc": "2026-12-13T04:34:31+00:00",
+  "exists": true,
+  "layout": {
+    "celebahq": {
+      "data_dir": false,
+      "images": 0,
+      "annotations": {
+        "CelebA-HQ-to-CelebA-mapping.txt": false,
+        "CelebAMask-HQ-attribute-anno.txt": false,
+        "list_eval_partition.txt": false
+      },
+      "complete": false
+    },
+    "celeba": {
+      "anno_dir": true,
+      "eval_dir": true,
+      "img_dir": true,
+      "identity_entries": 202599,
+      "unique_identity_labels": 10177,
+      "partition_entries": 202599,
+      "partition_counts": {
+        "0": 162770,
+        "1": 19867,
+        "2": 19962
+      },
+      "complete_annotations": true
+    }
+  },
+  "checks": {
+    "zip": {
+      "entries": 202599,
+      "matches_identity_annotations": true,
+      "crc_ok": true,
+      "sample_images": {
+        "img_align_celeba/000001.jpg": {
+          "size": [
+            178,
+            218
+          ],
+          "mode": "RGB",
+          "format": "JPEG"
+        },
+        "img_align_celeba/000002.jpg": {
+          "size": [
+            178,
+            218
+          ],
+          "mode": "RGB",
+          "format": "JPEG"
+        },
+        "img_align_celeba/202598.jpg": {
+          "size": [
+            178,
+            218
+          ],
+          "mode": "RGB",
+          "format": "JPEG"
+        },
+        "img_align_celeba/202599.jpg": {
+          "size": [
+            178,
+            218
+          ],
+          "mode": "RGB",
+          "format": "JPEG"
+        }
+      }
+    },
+    "partition_identity_consistent": true
+  },
+  "verdict": {
+    "usable_for_falco": false,
+    "dataset": "CelebA (original, aligned 202,599)",
+    "note": "This is the original CelebA, not CelebA-HQ. FALCO's loader expects data/<id>.jpg plus annotations/*.txt. The aligned images can support identity/attribute work and data checks, but they are not the course's CelebA-HQ anonymisation set."
+  },
+  "archives": {
+    "img_align_celeba.zip": {
+      "bytes": 1443490838
+    },
+    "img_align_celeba_png.7z": {
+      "multipart": true,
+      "parts": 16,
+      "names": [
+        "img_align_celeba_png.7z.001",
+        "img_align_celeba_png.7z.002",
+        "img_align_celeba_png.7z.003",
+        "img_align_celeba_png.7z.004",
+        "img_align_celeba_png.7z.005",
+        "img_align_celeba_png.7z.006",
+        "img_align_celeba_png.7z.007",
+        "img_align_celeba_png.7z.008",
+        "img_align_celeba_png.7z.009",
+        "img_align_celeba_png.7z.010",
+        "img_align_celeba_png.7z.011",
+        "img_align_celeba_png.7z.012",
+        "img_align_celeba_png.7z.013",
+        "img_align_celeba_png.7z.014",
+        "img_align_celeba_png.7z.015",
+        "img_align_celeba_png.7z.016"
+      ],
+      "all_but_last_equal_size": true,
+      "first_part_bytes": 734003200,
+      "last_part_bytes": 576914073,
+      "total_bytes": 11586962073,
+      "signature_ok": true
+    },
+    "img_celeba.7z": {
+      "multipart": true,
+      "parts": 14,
+      "names": [
+        "img_celeba.7z.001",
+        "img_celeba.7z.002",
+        "img_celeba.7z.003",
+        "img_celeba.7z.004",
+        "img_celeba.7z.005",
+        "img_celeba.7z.006",
+        "img_celeba.7z.007",
+        "img_celeba.7z.008",
+        "img_celeba.7z.009",
+        "img_celeba.7z.010",
+        "img_celeba.7z.011",
+        "img_celeba.7z.012",
+        "img_celeba.7z.013",
+        "img_celeba.7z.014"
+      ],
+      "all_but_last_equal_size": true,
+      "first_part_bytes": 734003200,
+      "last_part_bytes": 649030866,
+      "total_bytes": 10191072466,
+      "signature_ok": true
+    }
+  }
+}

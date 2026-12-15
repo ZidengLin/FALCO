@@ -1,0 +1,4 @@
+﻿method,config_id,planned_pairs,valid_identity_pairs,original_identity_accuracy,anonymous_identity_accuracy,expression_consistency,expression_pairs,mean_identity_cosine,note
+control-blur-heavy,sigma-auto,30,29,1.0,0.6896551724137931,0.4,30,0.5526556088721943,"sensitivity control, not an anonymisation method"
+control-blur-light,sigma-auto,30,30,1.0,1.0,0.8,30,0.8831525382896906,"sensitivity control, not an anonymisation method"
+control-copy,identity,30,30,1.0,1.0,1.0,30,1.0,"sensitivity control, not an anonymisation method"

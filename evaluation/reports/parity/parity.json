@@ -1,0 +1,290 @@
+{
+  "created_utc": "2026-12-13T04:33:11+00:00",
+  "n_images": 30,
+  "passed": true,
+  "rows": [
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\00_Adriana Lima93_207.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999999,
+      "max_probability_delta": 2.649805352916701e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\01_Adriana Lima178_77.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999996,
+      "max_probability_delta": 2.4932202968841466e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\02_Adriana Lima169_69.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999998,
+      "max_probability_delta": 5.683651072008189e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\03_Adriana Lima43_163.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999998,
+      "max_probability_delta": 8.026700593077862e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\04_Adriana Lima17_70.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999997,
+      "max_probability_delta": 2.300003598687539e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\05_Adriana Lima103_5.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999996,
+      "max_probability_delta": 1.8432343984464694e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\06_Adriana Lima89_203.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 1.0,
+      "max_probability_delta": 1.594500875778948e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\07_Adriana Lima87_201.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999997,
+      "max_probability_delta": 1.0756009749535167e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\08_Adriana Lima110_13.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999998,
+      "max_probability_delta": 4.252356498174459e-09,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\09_Adriana Lima10_2.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 1.0,
+      "max_probability_delta": 8.403052143002299e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\10_Adriana Lima127_29.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 1.0,
+      "max_probability_delta": 8.356753966598518e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\11_Adriana Lima199_99.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999997,
+      "max_probability_delta": 2.8564352883009292e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\12_Adriana Lima136_37.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999998,
+      "max_probability_delta": 8.183346889012455e-09,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\13_Adriana Lima197_97.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999998,
+      "max_probability_delta": 1.5015875654000865e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\14_Adriana Lima69_187.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999997,
+      "max_probability_delta": 1.6017905002385646e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\15_Adriana Lima141_43.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 1.0,
+      "max_probability_delta": 5.405752645515349e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\16_Adriana Lima144_46.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999998,
+      "max_probability_delta": 1.8449942462694935e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\17_Adriana Lima241_141.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999996,
+      "max_probability_delta": 4.486092060329572e-09,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\18_Adriana Lima143_45.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999998,
+      "max_probability_delta": 1.0660949900653804e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Adriana Lima\\19_Adriana Lima248_147.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999997,
+      "max_probability_delta": 1.3292304257284115e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Alex Lawther\\00_Alex Lawther214_78.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999997,
+      "max_probability_delta": 7.65700688409865e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Alex Lawther\\01_Alex Lawther12_16.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999998,
+      "max_probability_delta": 2.6897840066375522e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Alex Lawther\\02_Alex Lawther116_14.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999998,
+      "max_probability_delta": 8.996278944017888e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Alex Lawther\\03_Alex Lawther136_29.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999996,
+      "max_probability_delta": 4.659727832756477e-09,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Alex Lawther\\04_Alex Lawther126_20.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 1.0,
+      "max_probability_delta": 5.6785850910401336e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Alex Lawther\\05_Alex Lawther102_3.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999998,
+      "max_probability_delta": 1.6161507021550392e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Alex Lawther\\06_Alex Lawther131_26.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999998,
+      "max_probability_delta": 8.815478236279262e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Alex Lawther\\07_Alex Lawther33_107.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 1.0,
+      "max_probability_delta": 1.496575130488509e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Alex Lawther\\08_Alex Lawther76_138.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999996,
+      "max_probability_delta": 1.3200625120779463e-08,
+      "passed": true
+    },
+    {
+      "path": "datasets\\pins_subset\\pins_Alex Lawther\\09_Alex Lawther66_130.jpg",
+      "face_detected_equal": true,
+      "expression_label_equal": true,
+      "embedding_ok": true,
+      "embedding_cosine": 0.9999999999999998,
+      "max_probability_delta": 3.4253347158674785e-08,
+      "passed": true
+    }
+  ],
+  "legacy_scripts": {
+    "evaluation_models.py": 2096,
+    "evaluate_batch.py": 5593
+  },
+  "environment": {
+    "python": "3.13.2",
+    "executable": "python",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.2.4",
+    "opencv": "5.1.0",
+    "onnxruntime": "1.32.0",
+    "pillow": "13.0.0"
+  }
+}
